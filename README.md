@@ -348,3 +348,7 @@ Tem uma skill que faria diferença para PMEs brasileiras? Contribuições são b
   <sub>Licença MIT — use, adapte e compartilhe livremente.</sub><br>
   <sub>Feito com ❤️ para as PMEs do Brasil</sub>
 </p>
+
+## Propriedade intelectual
+
+Este projeto é propriedade intelectual da **Mangaba AI** ([mangaba.ia.br](https://mangaba.ia.br)). A Mangaba AI está em constituição: até a abertura do CNPJ, a titularidade está registrada em nome do fundador, Dheiver Santos, e será cedida integralmente à empresa. Todos os direitos reservados. Para uso comercial ou licenciamento, fale com a Mangaba AI em [mangaba.ia.br](https://mangaba.ia.br).
